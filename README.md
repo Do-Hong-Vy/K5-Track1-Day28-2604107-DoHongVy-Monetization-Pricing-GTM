@@ -92,32 +92,26 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Đỗ Hồng Vỹ
+- Mã học viên: 2A202604107
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối cho trung tâm tiếng Anh
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
-
-| Phần | Ở đâu |
-|---|---|
-| Trạm 1–5 | [`ngay-28/1-who-pays.md`](ngay-28/1-who-pays.md) đến [`ngay-28/5-trust.md`](ngay-28/5-trust.md) |
-| Phép tính Trạm 3–4 | [`ngay-28/3-cost-price.xlsx`](ngay-28/3-cost-price.xlsx): tab `cost`, `price`, `channel` |
-| Trạm 6 · One-Pager | [`ngay-28/ONE-PAGER.md`](ngay-28/ONE-PAGER.md) |
-| AI log | [`ngay-28/AI_SUPPORT_LOG.md`](ngay-28/AI_SUPPORT_LOG.md) |
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh duyệt chi từ ngân sách nhân sự (so thẳng với 18 triệu đồng/tháng trả cho 2 tư vấn viên ca tối) và trả 5.800đ cho mỗi cuộc hội thoại hoàn thành không cần chuyển người.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, mỗi cuộc hội thoại hoàn thành tốn 1.821đ (tổng 4 lớp 3.823.392đ ÷ 2.100 job hoàn thành), cho biên lãi gộp 68,6% (lãi gộp 8.356.608đ/tháng) và giữ được biên ≥ 60% miễn containment ≥ 54,9% (eval hiện tại 70,0%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Triển khai duy nhất kênh Partner-led qua phần mềm EduManager (1.200 trung tâm, thoát vùng chết 468,5 USD/tháng, biên sau chia 30% còn 55,2%), đồng thời thuyết phục người duyệt mua bằng cơ chế khóa nguồn bảng học phí, Zero-Data-Retention, kill-switch 1 phút và bộ bằng chứng 6 tài sản kèm deadline hoàn thiện trước 25/12/2026.
 
 ## 2. Test người lạ
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (K5 - Track 1)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (chỉ hỏi lại 2 câu làm rõ)
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Sau khi chia 30% doanh thu cho EduManager thì công ty còn lãi không, hay lỗ mất công đi làm? | Bổ sung rõ "biên sau chia 30% còn 55,2%" vào dòng `Kênh 90 ngày` và mốc "hòa vốn 50% sau chia tại 62,8%" ở mục 2. |
+| Ca chuyển người 30% kia có tính vào chi phí của mình không mà chi phí mỗi job lại là 1.821đ? | Ghi thêm chú thích trong ngoặc ở mục 2: "biến thể A chỉ tính QA 5%, bỏ 5,4 triệu chuyển người" để người đọc thấy ngay vì sao khoản đó nằm phía trung tâm. |
